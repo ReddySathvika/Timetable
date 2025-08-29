@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Time Table</title>
+    <style>
+        table, th, td {
+            border: 2px solid rgb(13, 3, 3);
+            text-align: center;
+            padding: 8px;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        th {
+            background-color: rgb(116, 111, 111);
+            color: white;
+        }
+
+        /* Hover effect for all table cells */
+        td:hover {
+            background-color: #f0e68c;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Hover effect for header */
+        th:hover {
+            background-color: #444;
+            color: #ffd700;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center"><ins>TIME TABLE</ins></h1>
+    <p align="center">SCHEDULE OF SUBJECTS</p>
+    <div>
+        <table align="center">
+            <tr>
+                <th>DAY/HR</th>
+                <th>10:30AM <br> TO <br> 11:20AM</th>
+                <th>11:20AM <br>TO  <br>12:10PM</th>
+                <th>12:10PM <br> TO <br> 1:00PM</th>
+                <th rowspan="6" width="20">L <br>U <br>N <br>C <br>H<br> <br> B <br>R <br> E <br>A<br>K</th>
+                <th>2:15PM <br> TO  <br>3:05PM</th>
+                <th>3:05PM  <br>TO  <br>3:55PM</th>
+                <th>3:55PM <br> TO  <br>4:45PM</th>
+            </tr>
+            <tr>
+                <td bgcolor="grey"><b>MON </b></td>
+                <td colspan="3">PDS LAB <br>ROOM NO:511</td>
+                <td>CNS</td>
+                <td>OB</td>
+                <td>OE</td>
+            </tr>
+            <tr>
+                <td bgcolor="grey"><b>TUE</b></td>
+                <td>WT</td>
+                <td>OB</td>
+                <td>CNS</td>
+                <td>INT-I</td>
+                <td>DWDM</td>
+                <td>OE</td>
+            </tr>
+            <tr>
+                <td bgcolor="grey"><b>WED </b></td>
+                <td>CNS</td>
+                <td>OB</td>
+                <td>INT-I</td>
+                <td>WT</td>
+                <td>PE</td>
+                <td>OE</td>
+            </tr>
+            <tr>
+                <td bgcolor="grey"><b>THU </b></td>
+                <td colspan="3">DWDM <br>ROOM NO:510</td>
+                <td>WT</td>
+                <td>PE</td>
+                <td>INT-I</td>
+            </tr>
+            <tr>
+                <td bgcolor="grey"><b>FRI </b></td>
+                <td colspan="3">WT LAB <br>ROOM NO:510</td>
+                <td colspan="2">DWDM</td>
+                <td>LIB</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
